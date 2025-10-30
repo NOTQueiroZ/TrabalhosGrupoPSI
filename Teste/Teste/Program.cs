@@ -11,6 +11,7 @@ namespace Teste
         static void Main(string[] args)
         {
             Console.WriteLine("Boa tarde");
+            Console.WriteLine("rui chega isto não é o bangladesh");
         }
     }
 }
